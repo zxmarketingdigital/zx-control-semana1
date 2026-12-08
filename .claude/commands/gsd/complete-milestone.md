@@ -19,8 +19,8 @@ Output: Milestone archived (roadmap + requirements), PROJECT.md evolved, git tag
 <execution_context>
 **Load these files NOW (before proceeding):**
 
-- @/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/complete-milestone.md (main workflow)
-- @/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/templates/milestone-archive.md (archive template)
+- @.claude/get-shit-done/workflows/complete-milestone.md (main workflow)
+- @.claude/get-shit-done/templates/milestone-archive.md (archive template)
   </execution_context>
 
 <context>

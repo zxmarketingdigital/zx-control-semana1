@@ -18,9 +18,9 @@ Lightweight alternative to `/gsd-map-codebase` — spawns one mapper agent inste
 </objective>
 
 <execution_context>
-@/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/scan.md
+@.claude/get-shit-done/workflows/scan.md
 </execution_context>
 
 <process>
-Execute the scan workflow from @/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/scan.md end-to-end.
+Execute the scan workflow from @.claude/get-shit-done/workflows/scan.md end-to-end.
 </process>

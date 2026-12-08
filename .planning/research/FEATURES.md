@@ -134,7 +134,7 @@ Prerequisite Checker ───────────────────�
 ## Sources
 
 - Reference product: `~/agente-ia-vendas/` (CLAUDE.md, setup scripts, templates) -- HIGH confidence
-- ZX LAB production systems: `~/.zxlab-mission-control/` (rate limiter, dispatch log, monitor, heartbeat) -- HIGH confidence
+- ZX LAB production systems: Mission Control (rate limiter, dispatch log, monitor, heartbeat) -- HIGH confidence
 - PROJECT.md requirements and constraints -- HIGH confidence
 - [Wizard UI Pattern: When to Use It](https://www.eleken.co/blog-posts/wizard-ui-pattern-explained) -- MEDIUM confidence
 - [Command Line Interface Guidelines](https://clig.dev/) -- MEDIUM confidence

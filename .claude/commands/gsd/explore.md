@@ -19,9 +19,9 @@ Accepts an optional topic argument: `/gsd-explore authentication strategy`
 </objective>
 
 <execution_context>
-@/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/explore.md
+@.claude/get-shit-done/workflows/explore.md
 </execution_context>
 
 <process>
-Execute the explore workflow from @/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/explore.md end-to-end.
+Execute the explore workflow from @.claude/get-shit-done/workflows/explore.md end-to-end.
 </process>

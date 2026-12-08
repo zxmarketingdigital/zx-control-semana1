@@ -191,4 +191,4 @@ pip install anthropic       # Option C: Anthropic Claude
 - [Anthropic Python SDK on PyPI](https://pypi.org/project/anthropic/) - v0.87.0, March 2026
 - [google-generativeai deprecation](https://github.com/google-gemini/deprecated-generative-ai-python) - Confirmed deprecated
 - [Pydantic Settings docs](https://docs.pydantic.dev/latest/concepts/pydantic_settings/) - Considered but rejected for simplicity
-- Existing ZX LAB production code: `~/.zxlab-mission-control/dispatch-log.py`, `~/agente-ia-vendas/` (agente-ia-vendas repo)
+- Existing ZX LAB production code: dispatch-log.py, `~/agente-ia-vendas/` (agente-ia-vendas repo)

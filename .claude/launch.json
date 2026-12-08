@@ -4,7 +4,7 @@
     {
       "name": "area-membros",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "7890", "--directory", "/Users/rcastrodigital/projetos/zx-control-semana1"],
+      "runtimeArgs": ["-m", "http.server", "7890", "--directory", "."],
       "port": 7890
     }
   ]
