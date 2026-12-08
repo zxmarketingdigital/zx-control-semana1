@@ -56,7 +56,7 @@ O aluno termina a primeira sessão com automações FUNCIONANDO no WhatsApp e Em
 
 ### Referência de implementação
 - **agente-ia-vendas** (`~/agente-ia-vendas/`): Repo público GitHub com padrão CLAUDE.md auto-executor + setup/ + templates/ — modelo exato a replicar
-- **Mission Control** (`~/.zxlab-mission-control/`): Sistema produção ZX LAB com todos os scripts que serão templated (rate limiter, dispatch log, monitor, heartbeat, dashboard)
+- **Mission Control** (`~/.operacao-ia/`): Sistema produção ZX LAB com todos os scripts que serão templated (rate limiter, dispatch log, monitor, heartbeat, dashboard)
 - **Templates prontos**: agent_template.py, watcher_template.py, sessions_template.py, agent_core_template.py — multi-provider IA, SQLite sessions, BANT prompt generation
 
 ### Stack aluno
@@ -96,7 +96,7 @@ O aluno termina a primeira sessão com automações FUNCIONANDO no WhatsApp e Em
 | Manter agente-ia-vendas como código integrado (não clone separado) | Evita complexidade de 2 repos no Day 1, mas herda templates testados | Validado — templates copiados para ~/.operacao-ia/ |
 | Setup aguarda "INICIAR SETUP" do aluno | Evita setup automático assustando aluno não-técnico | Validado — commit 48f1b56 |
 | User-Agent obrigatório em todas as chamadas HTTP | Cloudflare bloqueia requests sem User-Agent (Resend, Z-API) | Validado — descoberto em teste real |
-| Detecção de credenciais existentes | Alunos ZX LAB já têm Z-API/Resend configurados em ~/.zxlab-mission-control/.env | Validado — reutiliza sem redigitar |
+| Detecção de credenciais existentes | Alunos ZX LAB já têm Z-API/Resend configurados em ~/.operacao-ia/config/*.env | Validado — reutiliza sem redigitar |
 
 ## Evolution
 

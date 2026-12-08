@@ -17,9 +17,9 @@ changes that are irrelevant to code review.
 </objective>
 
 <execution_context>
-@/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/pr-branch.md
+@.claude/get-shit-done/workflows/pr-branch.md
 </execution_context>
 
 <process>
-Execute the pr-branch workflow from @/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/pr-branch.md end-to-end.
+Execute the pr-branch workflow from @.claude/get-shit-done/workflows/pr-branch.md end-to-end.
 </process>

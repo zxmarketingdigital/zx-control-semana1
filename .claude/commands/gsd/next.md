@@ -18,9 +18,9 @@ Supports `--force` flag to bypass safety gates (checkpoint, error state, verific
 </objective>
 
 <execution_context>
-@/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/next.md
+@.claude/get-shit-done/workflows/next.md
 </execution_context>
 
 <process>
-Execute the next workflow from @/Users/rcastrodigital/projetos/zx-control-semana1/.claude/get-shit-done/workflows/next.md end-to-end.
+Execute the next workflow from @.claude/get-shit-done/workflows/next.md end-to-end.
 </process>
