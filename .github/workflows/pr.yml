@@ -9,4 +9,4 @@ jobs:
   validar:
     runs-on: ubuntu-latest
     steps:
-      - uses: zxmarketingdigital/setup-ci@v1
+      - uses: zxmarketingdigital/setup-ci@26af694180e33b613ae38e06acdf03599009c4f9 # main com opt-in site_publico (a tag v1 e anterior a ele)
